@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Final Brand Color System */
+  --color-brand-green-50: #F4FBF6;
+  --color-brand-green-100: #E5F4E9;
+  --color-brand-green-200: #D5EBDD;
+  --color-brand-green-600: #27864D;
+  --color-brand-green-700: #1F6F3F;
+
+  --color-brand-blue-50: #F4F9FE;
+  --color-brand-blue-100: #E5F0FC;
+  --color-brand-blue-200: #D7E8FA;
+
+  --color-brand-navy-800: #224A72;
+  --color-brand-navy-900: #163451;
+  --color-brand-navy-950: #0F253B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #163451;
+    background-color: #ffffff;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.bg-brand-hero {
+  background: linear-gradient(135deg, #E5F4E9 0%, #FFFFFF 48%, #E5F0FC 100%);
+}
+
+.bg-brand-green-section {
+  background: linear-gradient(180deg, #E5F4E9 0%, #F4FBF6 100%);
+}
+
+.bg-brand-blue-section {
+  background: linear-gradient(180deg, #E5F0FC 0%, #F4F9FE 100%);
+}
+
+.bg-brand-soft-split {
+  background: linear-gradient(135deg, #E5F4E9 0%, #FFFFFF 52%, #E5F0FC 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

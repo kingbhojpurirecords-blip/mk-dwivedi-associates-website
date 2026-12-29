@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5F4E9"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E5F0FC"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#163451" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="720" cy="60" r="140" fill="#D5EBDD" opacity="0.28"/>
+  <circle cx="80" cy="400" r="120" fill="#E5F0FC" opacity="0.45"/>
+  <g opacity="0.22" stroke="#163451" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/><line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/><line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/><line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/><line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+  
+    <g filter="url(#sh)">
+      <rect x="135" y="70" width="530" height="310" rx="22" fill="#FFFFFF" stroke="#D5EBDD" stroke-width="2"/>
+      <path d="M276 116 L354 146 V220 C354 274 320 314 276 332 C232 314 198 274 198 220 V146 L276 116 Z" fill="#E5F4E9" stroke="#27864D" stroke-width="2.5"/>
+      <path d="M250 222 L268 240 L306 196" stroke="#27864D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="398" y="154" font-family="serif" font-size="24" font-weight="700" fill="#163451">Insurance Matters</text>
+      <text x="398" y="180" font-family="sans-serif" font-size="12" font-weight="600" fill="#27864D">Policy &amp; Claim Documentation</text>
+      <rect x="398" y="206" width="230" height="36" rx="9" fill="#E5F0FC"/>
+      <text x="414" y="229" font-family="sans-serif" font-size="12" font-weight="600" fill="#163451">Policy Clauses &amp; Exclusions</text>
+      <rect x="398" y="254" width="230" height="36" rx="9" fill="#E5F4E9"/>
+      <text x="414" y="277" font-family="sans-serif" font-size="12" font-weight="600" fill="#163451">Claim Rejection Representations</text>
+      <rect x="398" y="302" width="230" height="36" rx="9" fill="#E5F0FC"/>
+      <text x="414" y="325" font-family="sans-serif" font-size="12" font-weight="600" fill="#163451">Ombudsman Grievance Guidance</text>
+    </g>
+  
+</svg>

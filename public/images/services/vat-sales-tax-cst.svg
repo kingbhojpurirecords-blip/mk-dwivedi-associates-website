@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5F4E9"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D7E8FA"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#163451" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="720" cy="60" r="140" fill="#D5EBDD" opacity="0.28"/>
+  <circle cx="80" cy="400" r="120" fill="#D7E8FA" opacity="0.45"/>
+  <g opacity="0.22" stroke="#163451" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/><line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/><line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/><line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/><line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+  
+    <g filter="url(#sh)">
+      <rect x="160" y="65" width="480" height="320" rx="22" fill="#FFFFFF" stroke="#D5EBDD" stroke-width="2"/>
+      <rect x="195" y="102" width="170" height="18" rx="9" fill="#163451"/>
+      <rect x="195" y="134" width="410" height="2" fill="#E5F0FC"/>
+      <rect x="195" y="158" width="124" height="110" rx="14" fill="#E5F4E9" stroke="#D5EBDD"/>
+      <text x="257" y="208" text-anchor="middle" font-family="serif" font-size="24" font-weight="700" fill="#163451">VAT</text>
+      <text x="257" y="234" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#27864D">State Levy</text>
+      <rect x="338" y="158" width="124" height="110" rx="14" fill="#E5F0FC" stroke="#D7E8FA"/>
+      <text x="400" y="208" text-anchor="middle" font-family="serif" font-size="24" font-weight="700" fill="#163451">CST</text>
+      <text x="400" y="234" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#163451">Inter-State</text>
+      <rect x="481" y="158" width="124" height="110" rx="14" fill="#E5F4E9" stroke="#D5EBDD"/>
+      <text x="543" y="208" text-anchor="middle" font-family="serif" font-size="20" font-weight="700" fill="#163451">FORMS</text>
+      <text x="543" y="234" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#27864D">Assessments</text>
+      <rect x="195" y="294" width="410" height="54" rx="12" fill="#163451"/>
+      <text x="400" y="326" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Legacy Assessments, C-Forms &amp; Commercial Tax Representation</text>
+    </g>
+  
+</svg>

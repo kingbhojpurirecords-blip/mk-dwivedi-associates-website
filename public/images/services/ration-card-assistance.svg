@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5F4E9"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E5F0FC"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#163451" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="720" cy="60" r="140" fill="#D5EBDD" opacity="0.28"/>
+  <circle cx="80" cy="400" r="120" fill="#E5F0FC" opacity="0.45"/>
+  <g opacity="0.22" stroke="#163451" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/><line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/><line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/><line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/><line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+  
+    <g filter="url(#sh)">
+      <rect x="140" y="76" width="520" height="298" rx="22" fill="#FFFFFF" stroke="#D5EBDD" stroke-width="2"/>
+      <path d="M270 132 L346 196 H194 Z" fill="#27864D"/>
+      <rect x="210" y="196" width="120" height="106" rx="8" fill="#E5F4E9" stroke="#27864D" stroke-width="2"/>
+      <rect x="252" y="242" width="36" height="60" rx="4" fill="#163451"/>
+      <text x="388" y="156" font-family="serif" font-size="24" font-weight="700" fill="#163451">Ration Card Desk</text>
+      <text x="388" y="182" font-family="sans-serif" font-size="12" font-weight="600" fill="#27864D">Food &amp; Civil Supplies Dossiers</text>
+      <rect x="388" y="208" width="234" height="34" rx="8" fill="#E5F0FC"/>
+      <text x="404" y="230" font-family="sans-serif" font-size="12" font-weight="600" fill="#163451">New Household Applications</text>
+      <rect x="388" y="254" width="234" height="34" rx="8" fill="#E5F4E9"/>
+      <text x="404" y="276" font-family="sans-serif" font-size="12" font-weight="600" fill="#163451">Member Addition &amp; Updates</text>
+      <rect x="388" y="300" width="234" height="34" rx="8" fill="#E5F0FC"/>
+      <text x="404" y="322" font-family="sans-serif" font-size="12" font-weight="600" fill="#163451">Address &amp; Identity Alignment</text>
+    </g>
+  
+</svg>

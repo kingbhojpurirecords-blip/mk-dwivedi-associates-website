@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5F0FC"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E5F4E9"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#163451" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="720" cy="60" r="140" fill="#D5EBDD" opacity="0.28"/>
+  <circle cx="80" cy="400" r="120" fill="#E5F4E9" opacity="0.45"/>
+  <g opacity="0.22" stroke="#163451" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/><line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/><line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/><line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/><line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+  
+    <g filter="url(#sh)">
+      <rect x="150" y="96" width="500" height="278" rx="22" fill="#FFFFFF" stroke="#D7E8FA" stroke-width="2"/>
+      <path d="M150 118 L400 264 L650 118" stroke="#163451" stroke-width="2.5" fill="#E5F0FC" fill-opacity="0.5"/>
+      <rect x="225" y="64" width="350" height="170" rx="14" fill="#FFFFFF" stroke="#D5EBDD" stroke-width="2"/>
+      <rect x="255" y="92" width="170" height="14" rx="7" fill="#163451"/>
+      <rect x="255" y="120" width="286" height="9" rx="4.5" fill="#D7E8FA"/>
+      <rect x="255" y="140" width="260" height="9" rx="4.5" fill="#D7E8FA"/>
+      <rect x="255" y="160" width="210" height="9" rx="4.5" fill="#D5EBDD"/>
+      <circle cx="400" cy="258" r="34" fill="#27864D" stroke="#FFFFFF" stroke-width="4"/>
+      <path d="M388 258 L396 266 L414 248" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="400" y="336" text-anchor="middle" font-family="serif" font-size="18" font-weight="700" fill="#163451">Formal Legal Notices &amp; Reasoned Replies</text>
+    </g>
+  
+</svg>

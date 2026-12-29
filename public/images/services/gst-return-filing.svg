@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5F0FC"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E5F4E9"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#163451" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="720" cy="60" r="140" fill="#D7E8FA" opacity="0.28"/>
+  <circle cx="80" cy="400" r="120" fill="#E5F4E9" opacity="0.45"/>
+  <g opacity="0.22" stroke="#163451" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/><line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/><line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/><line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/><line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+  
+    <g filter="url(#sh)">
+      <rect x="120" y="65" width="340" height="320" rx="20" fill="#FFFFFF" stroke="#D7E8FA" stroke-width="2"/>
+      <rect x="148" y="96" width="160" height="16" rx="8" fill="#163451"/>
+      <rect x="148" y="124" width="220" height="10" rx="5" fill="#D7E8FA"/>
+      <g transform="translate(148,162)">
+        <rect x="0" y="0" width="284" height="44" rx="10" fill="#E5F4E9"/>
+        <text x="16" y="27" font-family="sans-serif" font-size="14" font-weight="700" fill="#163451">GSTR-1</text>
+        <text x="112" y="27" font-family="sans-serif" font-size="12" fill="#27864D">Outward Supplies</text>
+        <rect x="0" y="56" width="284" height="44" rx="10" fill="#E5F0FC"/>
+        <text x="16" y="83" font-family="sans-serif" font-size="14" font-weight="700" fill="#163451">GSTR-3B</text>
+        <text x="112" y="83" font-family="sans-serif" font-size="12" fill="#163451">Summary &amp; ITC</text>
+        <rect x="0" y="112" width="284" height="44" rx="10" fill="#E5F4E9"/>
+        <text x="16" y="139" font-family="sans-serif" font-size="14" font-weight="700" fill="#163451">GSTR-9</text>
+        <text x="112" y="139" font-family="sans-serif" font-size="12" fill="#27864D">Annual Filing</text>
+      </g>
+      <rect x="488" y="95" width="195" height="260" rx="20" fill="#163451"/>
+      <text x="585" y="138" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#E5F4E9">ITC RECONCILIATION</text>
+      <rect x="518" y="230" width="26" height="82" rx="6" fill="#D7E8FA"/>
+      <rect x="556" y="198" width="26" height="114" rx="6" fill="#27864D"/>
+      <rect x="594" y="176" width="26" height="136" rx="6" fill="#E5F4E9"/>
+      <rect x="632" y="212" width="26" height="100" rx="6" fill="#27864D"/>
+    </g>
+  
+</svg>
